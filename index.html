@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- ShareChat Suite web address. The launcher's code, tool list and updates load from creative-marketing-suite (one copy for web and desktop). -->
+<base href="https://creative-marketing-suite.github.io/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0e16">
+<title>Home</title>
+<link rel="manifest" href="https://sharechat-suite.github.io/manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="suite/style.css">
+<link rel="stylesheet" href="account.css">
+<style>#install[hidden]{display:none!important}</style>
+</head>
+<body>
+<div class="fog" aria-hidden="true"></div>
+<div class="shell">
+  <aside class="side">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div><b>Creative Marketing Suite</b><span>ShareChat</span></div>
+    </div>
+    <nav class="nav" id="nav" aria-label="App categories"></nav>
+    <div class="hint"><span><kbd>/</kbd> Search</span><span><kbd>Esc</kbd> Clear search</span></div>
+  </aside>
+  <div class="main">
+    <div class="bar">
+      <h1 id="title">All apps</h1>
+      <button class="open" id="install" type="button" hidden>Install app</button>
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+        <input id="q" type="search" placeholder="Search apps" aria-label="Search apps" autocomplete="off">
+        <kbd aria-hidden="true">/</kbd>
+      </label>
+    </div>
+    <div class="update" id="update" role="status" hidden></div>
+    <div class="update news" id="news" role="status" hidden></div>
+    <div id="main"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+<script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("https://sharechat-suite.github.io/sw.js", { scope: "https://sharechat-suite.github.io/" }).catch(function () {});</script>
+<script src="web.js"></script>
+<script src="suite/renderer.js"></script>
+<script src="extguide.js"></script>
+<script src="invite.js"></script>
+<script src="installcard.js"></script>
+<script src="welcome.js"></script>
+<script src="account.js"></script>
+</body>
+</html>
